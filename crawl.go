@@ -36,7 +36,7 @@ var db *gorm.DB
 func InitDB() {
 	// -------------------------- 配置你的 MySQL 信息 --------------------------
 	// DSN 格式：user:password@tcp(127.0.0.1:3306)/dbname?charset=utf8mb4&parseTime=True&loc=Local
-	dsn := "root:4ay1nkal3u8ed77y@tcp(115.190.63.207:3306)/day1?charset=utf8mb4&parseTime=True&loc=Local"
+	dsn := "root:4ay1nkal3u8ed77y@tcp(115.190.63.207:3306)/crawl?charset=utf8mb4&parseTime=True&loc=Local"
 	// -------------------------------------------------------------------------
 
 	// 打开数据库连接
